@@ -11,8 +11,8 @@ export default function Navbar() {
                     <Image
                         src="/logo.png"
                         alt="FarmBid Logo"
-                        width={200}
-                        height={65}
+                        width={400}
+                        height={130}
                         priority
                         className="w-auto h-14"
                     />
